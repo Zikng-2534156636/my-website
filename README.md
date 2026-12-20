@@ -121,7 +121,7 @@ server {
         try_files $uri $uri/ =404;
     }
 
-    location ~* \.(css|js|png|jpg|jpeg|svg|ico)$ {
+    location ~* \.(png|jpg|jpeg|svg|ico)$ {
         expires 7d;
         access_log off;
     }
@@ -162,6 +162,8 @@ curl -I http://127.0.0.1/
 ```
 
 随后刷新浏览器即可看到最新内容；Nginx 直接托管静态文件，无需重启服务。
+
+> 说明：仅对图片设置 7 天缓存，CSS 与 JavaScript 保持默认校验策略，确保发布新版本后普通刷新即可及时加载新样式与脚本。
 
 ## 设计与实现说明
 
