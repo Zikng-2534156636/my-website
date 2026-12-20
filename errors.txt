@@ -1,3 +1,0 @@
-ERROR: Database failed
-ERROR: Timeout
-New issue found
