@@ -441,6 +441,69 @@ svg {
   -webkit-text-fill-color: transparent;
 }
 
+.hero-release {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  max-width: 100%;
+  margin-top: 22px;
+  padding: 8px 13px 8px 9px;
+  border: 1px solid rgba(103, 232, 249, 0.25);
+  border-radius: 999px;
+  background: rgba(34, 211, 238, 0.075);
+  color: #d5f7ff;
+  font-size: 12.5px;
+  font-weight: 550;
+  letter-spacing: 0.01em;
+  box-shadow: 0 8px 24px rgba(2, 6, 23, 0.18);
+  transition: border-color 0.25s ease, background 0.25s ease, transform 0.25s var(--ease);
+}
+
+.hero-release:hover {
+  border-color: rgba(103, 232, 249, 0.5);
+  background: rgba(34, 211, 238, 0.13);
+  transform: translateY(-2px);
+}
+
+.release-tag {
+  flex: 0 0 auto;
+  padding: 4px 8px;
+  border-radius: 999px;
+  background: linear-gradient(120deg, #22d3ee, #38bdf8);
+  color: #062231;
+  font-family: var(--font-mono);
+  font-size: 9.5px;
+  font-weight: 800;
+  letter-spacing: 0.11em;
+}
+
+.release-text {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.hero-release svg {
+  flex: 0 0 auto;
+  width: 15px;
+  height: 15px;
+  fill: none;
+  stroke: var(--cyan-soft);
+  stroke-width: 1.9;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  transition: transform 0.25s ease;
+}
+
+.hero-release:hover svg {
+  transform: translateX(3px);
+}
+
+.hero-release + .hero-actions {
+  margin-top: 23px;
+}
+
 .hero-actions {
   display: flex;
   flex-wrap: wrap;
@@ -2447,6 +2510,18 @@ a.contact-card:hover {
   .hero-actions {
     flex-direction: column;
     align-items: stretch;
+  }
+
+  .hero-release {
+    width: 100%;
+    border-radius: 14px;
+  }
+
+  .release-text {
+    flex: 1;
+    white-space: normal;
+    text-align: left;
+    line-height: 1.55;
   }
 
   .btn {
